@@ -1,0 +1,22 @@
+{
+  "name": "apimovi",
+  "version": "1.0.0",
+  "description": "consumiendo apis",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Luis29099/apimovie.git"
+  },
+  "keywords": [
+    "api"
+  ],
+  "author": "Luis Esteban Narvaez",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Luis29099/apimovie/issues"
+  },
+  "homepage": "https://github.com/Luis29099/apimovie#readme"
+}
